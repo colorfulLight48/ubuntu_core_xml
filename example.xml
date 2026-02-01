@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="style.xsl"?>
+<node>
+    <creator>Astro77</creator>
+    <timestamp>2026-01-31T12:00:00Z</timestamp>
+    <model_details>
+        <series>16</series>
+        <model>my-custom-device</model>
+        <architecture>amd64</architecture>
+        <authority-id>your-account-id</authority-id>
+        <brand-id>your-account-id</brand-id>
+        <base>core22</base>
+        <grade>signed</grade>
+    </model_details>
+    <snaps>
+        <snap name="pc" id="UqFpUZu9JvGvU8" channel="22/stable" type="gadget" />
+        <snap name="pc-kernel" id="pYVQrva9CbaD" channel="22/stable" type="kernel" />
+        <snap name="core22" id="amG7008U6Y9" channel="latest/stable" type="base" />
+    </snaps>
+</node>
